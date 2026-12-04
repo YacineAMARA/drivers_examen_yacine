@@ -1,4 +1,3 @@
-test yacine
 # Linux Drivers Exam
 
 This repository contains the exams about Linux driver development.
